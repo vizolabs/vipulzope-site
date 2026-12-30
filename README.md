@@ -1,3 +1,19 @@
+# vipulzope.in
+
+Deployed to Cloudflare Pages (project `vipulzope-site`) at https://vipulzope.in.
+
+## Deploying updates
+
+```sh
+npm ci
+npm run build
+npx wrangler pages deploy dist --project-name=vipulzope-site --branch=main
+```
+
+Run `npx wrangler login` once, or set `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` in the environment.
+
+---
+
 # Astro Starter Kit: Minimal
 
 ```sh
