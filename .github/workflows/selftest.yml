@@ -1,0 +1,7 @@
+name: SelfTest
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: self-hosted
+    steps:
+      - run: echo "self-hosted works"
